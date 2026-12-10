@@ -1,8 +1,8 @@
 {
     "version": 10,
-    "$comment": "csCMake presets, sibling layout (presets/layout/sibling.json), plus the values of this library (it does not use csCMake): the fmt of third_party_base_libs instead of the bundled copy, position independent, no example; macOS 13.3",
+    "$comment": "csCMake presets, src layout (presets/layout/src.json), plus the values of this library (it does not use csCMake): the fmt of third_party_base_libs instead of the bundled copy, position independent, no example; macOS 13.3",
     "include": [
-        "${sourceParentDir}/csCMake/presets/csCMakeProjectSetup-common.json"
+        "${sourceParentDir}/../csCMake/presets/csCMakeProjectSetup-common.json"
     ],
     "configurePresets": [
         {
@@ -10,7 +10,7 @@
             "hidden": true,
             "inherits": "cscmake-common-project-setup",
             "environment": {
-                "CSCMAKE_WORKSPACE_ROOT": "${sourceParentDir}",
+                "CSCMAKE_WORKSPACE_ROOT": "${sourceParentDir}/..",
                 "CSCMAKE_ROOT": "$env{CSCMAKE_WORKSPACE_ROOT}/csCMake",
                 "CSCMAKE_BUILD_SUB_DIR": "$env{CSCMAKE_CSV1_SUB_DIR}"
             },
